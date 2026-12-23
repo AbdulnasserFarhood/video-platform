@@ -1,0 +1,22 @@
+# ملفات الفيديو والصوت الكبيرة
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+media/
+uploads/
+outputs/
+
+# Node
+node_modules/
+.next/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# أسرار ومتغيرات البيئة
+.env
+.env.*
