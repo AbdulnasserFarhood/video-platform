@@ -1,0 +1,21 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# Audio / transcription
+faster-whisper==1.2.1
+pydub==0.25.1
+numpy==1.26.4
+librosa==0.10.1
+
+# TTS (open source)
+piper-tts==0.1.0
+
+# Video processing
+moviepy==1.0.3
+
+# Utils
+aiofiles==23.2.1
+ffmpeg-python==0.2.0
